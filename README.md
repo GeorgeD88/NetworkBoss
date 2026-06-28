@@ -3,6 +3,8 @@
 
 **24/7 network monitoring daemon for a Raspberry Pi** that discovers devices on the local network, builds an identity profile for each one, and persists everything for visibility into who's connected and when.
 
+***Licensed under GPLv3 — see `LICENSE`***
+
 ## Architecture
 
 NetworkBoss is built around a **Controller/Coordinator pattern** with dependency-injected, interface-based components.   
