@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.db
+
+# files specific to me
+full_src_layout.png
+markdown/
+src/storage/diff_interface_implementation.py
